@@ -4,7 +4,7 @@ function MoodHistory({ history, onClear, onReset }) {
     Fatigué: "#81d4fa",
     Stressé: "#ef9a9a",
     Motivé: "#a5d6a7",
-    Neutre: "#dcdcdc",
+   
   };
 
   return (
@@ -44,9 +44,7 @@ function MoodHistory({ history, onClear, onReset }) {
             backgroundColor: "#7fccff",
             border: "none",
             borderRadius: "6px",
-            cursor: "pointer",
-            fontWeight: "600",
-            margin: "0 5px",
+ 
           }}
         >
           Réinitialiser 🔄
@@ -55,7 +53,7 @@ function MoodHistory({ history, onClear, onReset }) {
 
       <div>
         {history.length === 0 ? (
-          <p style={{ opacity: 0.7 }}>Aucune humeur 😶</p>
+          <p >Aucune humeur 😶</p>
         ) : (
           history.map((mood, index) => (
             <span
